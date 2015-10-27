@@ -1,5 +1,7 @@
 ## Adding files to WordPress using SFTP
 
+[SFTP Reference](https://support.cs.utah.edu/index.php?option=com_content&task=view&id=33&Itemid=59)
+
 ### Login using SFTP - ARRA Example
 
 To login using the command line, type `sftp -P 2222 arra@45.33.90.138`. Command will then prompt the user to enter a password for access.
