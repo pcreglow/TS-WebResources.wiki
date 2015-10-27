@@ -1,5 +1,7 @@
 ## Changing file permissions in WordPress - `chmod`
 
+[`chmod` Reference](http://sp.uconn.edu/~msaba/sysadmin/user/FilePermissions.html)
+
 ### Determining the file permission of a file using SFTP
 
 In SFTP, you can check the file permission of a file with the following command: `ls -l <file name>`
