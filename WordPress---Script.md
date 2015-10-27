@@ -1,5 +1,7 @@
 ## Adding JavaScript/Scripts to WordPress Theme
 
+Reference: [WordPress Codex](https://codex.wordpress.org/Function_Reference/wp_enqueue_script) [Using JavaScript Codex](https://codex.wordpress.org/Using_Javascript)
+
 ### Getting started using SFTP
 
 First, add the `js` file to WordPress theme's `js directory` using SFTP.
