@@ -1,6 +1,8 @@
 ## Adding JavaScript/Scripts to WordPress Theme
 
-Reference: [WordPress Codex](https://codex.wordpress.org/Function_Reference/wp_enqueue_script) [Using JavaScript Codex](https://codex.wordpress.org/Using_Javascript)[Restrict JS files to single page](http://orbitingweb.com/blog/preventing-plugins-from-loading-js-css-on-all-pages/)
+Reference: [WordPress Codex](https://codex.wordpress.org/Function_Reference/wp_enqueue_script) 
+[Using JavaScript Codex](https://codex.wordpress.org/Using_Javascript)
+[Restrict JS files to single page](http://orbitingweb.com/blog/preventing-plugins-from-loading-js-css-on-all-pages/)
 
 ### Getting started using SFTP
 
